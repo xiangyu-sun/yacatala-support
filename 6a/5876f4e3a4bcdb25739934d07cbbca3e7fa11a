@@ -1,0 +1,22 @@
+.appsites-manifest
+  h_5d6515aa2216ac 10-21
+ca/index.html
+  h_5d6515aa2216ac 88-91,99-100,107-108,112,116,120,130,134,146
+es/index.html
+  h_5d6515aa2216ac 91,99-100,107-108,112,116,120,130,134,146
+index.html
+  h_5d6515aa2216ac 91,99-100,107-108,112,116,120,130,134,150
+support.html
+  h_5d6515aa2216ac 87,89,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6a5876f4e3a4bcdb25739934d07cbbca3e7fa11a",
+  "prompts": {},
+  "humans": {
+    "h_5d6515aa2216ac": {
+      "author": "Xiangyu  Sun <Xiangyu.sun@glovoapp.com>"
+    }
+  }
+}
